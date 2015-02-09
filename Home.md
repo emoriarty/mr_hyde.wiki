@@ -1,7 +1,4 @@
 Welcome to the mr_hyde wiki!
 
-Phase 1
-
-* gem creation.
-* make default config where all common resources reside.
-* extend Jekyll::Commands::New to generate just the necessary files and folders per blog.
+## Index
+* [Mr. Hyde Phases](https://github.com/emoriarty/mr_hyde/wiki/Phases)
