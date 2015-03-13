@@ -5,3 +5,12 @@ The main goal once you have your site (or subsite) designed, is to focus only on
 To accomplish this, Mr. Hyde is based on [jekyll](http://jekyllrb.com/), in fact the sites are generated with jekyll orchestrated by Mr. Hyde.
 
 The purpose of this wiki is to have all the documentation about Mr. Hyde well organized so I will try to have it up to date.
+
+# Index
+* Getting started
+* Creating sites
+* Building sites
+* Cleaning/Removing sites
+* Local server
+* Structure and organization
+* How to build a site
