@@ -23,10 +23,11 @@ The above command generates the basic structure where you can begin to develop y
 Once we have the root folder created, it will have the next content:
 
 ```shell
-    _mrhyde.yml
-    _config.yml
-    sources
-``
+.
+├── _mrhyde.yml
+├── _config.yml
+└── sources
+```
 
 * `_mrhyde.yml` can be defined the configuraions of Mr. Hyde.
 * `_config.yml` will define the common configurations options for jekyll nested sites including the main site.
@@ -37,11 +38,13 @@ Once we have the root folder created, it will have the next content:
 The sources folder contains has the next structure:
 
 ```shell
-    _assets
-    _includes
-    _layouts
-    _sites
-    welcome
+.
+└── sources
+    ├── _assets
+    ├── _includes
+    ├── _layouts
+    ├── _sites
+    └── welcome
 ```
 
 * `_assets` contains all the commons assets that can be shared across all the site (main site and nested sites).
@@ -50,3 +53,23 @@ The sources folder contains has the next structure:
 * `_sites` contains all the nested sites which have the same structure than a jekyll site.
 * `welcome` is the main site having the same structure than any jekyll site. By default this site is called _main_.
 
+## Building
+
+You can build all the sites at once or each site one by one, except the main site which must build all sites at the same if not so we just have the main site built.
+
+The commands for building are:
+
+```shell
+mrhyde build
+```
+The above command builds all the site including nested sites.
+
+```shell
+mrhyde site build site_name
+```
+It generates the content just for the site_name folder which must be within `_sites` directory.
+
+```shell
+mrhyde site build --all
+```
+This command builds all the nested sites within _sites.
