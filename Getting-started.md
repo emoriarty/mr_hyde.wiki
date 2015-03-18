@@ -73,3 +73,30 @@ It generates the content just for the site_name folder which must be within `_si
 mrhyde site build --all
 ```
 This command builds all the nested sites within _sites.
+
+## Removing a Site
+You can remove a built site or completely with the next command:
+
+```shell
+mrhyde site rm site_name
+```
+The last snippet will remove the built nested site from `site` directory.
+
+```shell
+mrhyde site rm --all
+```
+This command will remove all built sites.
+
+```shell
+mrhyde site rm --full site_name
+```
+The `--full` option ensures the built and source content are totally removed. **Take care with this command**.
+
+You can use the `--all` and `--full` at the same time.
+
+## Server
+When developing a new site you want to see the results without deploying the content into a server so you can see the results once built executing the next command:
+
+```shell
+mrhyde serve
+```
