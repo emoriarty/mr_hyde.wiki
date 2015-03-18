@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installing Mr. Hyde
 
 The first thing you have to do is installing the gem and that gives you the command line tool `mrhyde`:
