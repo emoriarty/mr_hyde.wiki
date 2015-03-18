@@ -8,9 +8,3 @@ The purpose of this wiki is to have all the documentation about Mr. Hyde well or
 
 # Index
 * [[Getting started]]
-* Creating sites
-* Building sites
-* Cleaning/Removing sites
-* Local server
-* Structure and organization
-* How to build a site
