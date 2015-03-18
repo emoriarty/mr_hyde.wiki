@@ -7,7 +7,7 @@ To accomplish this, Mr. Hyde is based on [jekyll](http://jekyllrb.com/), in fact
 The purpose of this wiki is to have all the documentation about Mr. Hyde well organized so I will try to have it up to date.
 
 # Index
-* Getting started
+* [[Getting started]]
 * Creating sites
 * Building sites
 * Cleaning/Removing sites
