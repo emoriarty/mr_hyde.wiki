@@ -38,6 +38,8 @@
 - [ ] `build` shortcut for `site build`
 - [ ] `rm` shortcut for `site rm`
 - [ ] `list` add option `--draft` (will list for sites not built)
+#### Bugs
+- [ ] option `--full` in command `build` is not working
 
 ### v.0.2.2
 - [ ] `serve` command might have the `--watch` option
