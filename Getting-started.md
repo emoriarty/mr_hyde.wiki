@@ -53,24 +53,24 @@ The sources folder contains has the next structure:
 
 ## Building
 
-You can build all the sites at once or each site one by one, except the main site which must build all sites at the same if not so we just have the main site built.
+You can build all nested sites at once or one by one. The main site is built like nested sites but must re-build nested sites which were built (whithin `site` folder), this happens because when the main site is built then the `site` folder is removed.
 
 The commands for building are:
 
 ```shell
 mrhyde build
 ```
-The above command builds all the site including nested sites.
+The above command builds the main site but if you want to build all nested sites along with the main site then you must add the `--full` option.
 
 ```shell
 mrhyde site build site_name
 ```
-It generates the content just for the site_name folder which must be within `_sites` directory.
+It generates the content just for the site_name folder which must be within `sources/_sites` directory.
 
 ```shell
 mrhyde site build --all
 ```
-This command builds all the nested sites within _sites.
+This command builds all the nested sites within `sources/_sites`.
 
 ## Removing a Site
 You can remove a built site or completely with the next command:
@@ -78,7 +78,7 @@ You can remove a built site or completely with the next command:
 ```shell
 mrhyde site rm site_name
 ```
-The last snippet will remove the built nested site from `site` directory.
+The last snippet will remove the built site name from `site` directory.
 
 ```shell
 mrhyde site rm --all
@@ -91,6 +91,18 @@ mrhyde site rm --full site_name
 The `--full` option ensures the built and source content are totally removed. **Take care with this command**.
 
 You can use the `--all` and `--full` at the same time.
+
+## List sites
+The nested sites can be shown in the command line with the next command:
+
+```shell
+mrhyde list
+```
+The above command shows the sites whithin `sources/_sites`. If you want to show the nested built sites then:
+
+```shell
+mrhyde list --built
+```
 
 ## Server
 When developing a new site you want to see the results without deploying the content into a server so you can see the results once built executing the next command:
