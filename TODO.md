@@ -36,9 +36,9 @@
 - [x] `build` shortcut for `site build`
 - [x] `rm` shortcut for `site rm`
 - [x] `list` add option `--draft` (will list for sites not built)
+- [x] Optimized size of asset image of subsite template.
 #### Issues
 - [x] Option `--all` in command `build` is not working.
-- [x] Reduce size of asset image of subsite template.
 - [x] Building a blank site was causing an error.
 
 ### v0.2.2
