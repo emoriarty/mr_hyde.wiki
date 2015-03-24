@@ -8,7 +8,7 @@
 - [ ] Adapt testing
 
 ## Branch "server" 
-### v.0.2.0
+### v0.2.0
 - [x] Modify the site template: One with a complete jekyll, example, another with just Mr. Hyde assets.
 - [x] Create 2 blank templates for subsite, one with own styles another with main styles
 - [x] Renaming Blog by Site
@@ -32,14 +32,19 @@
 - [x] Add serve comman line.
 - [x] Site listing testing
 
-### v.0.2.1
-- [ ] `site rm` command has to ask if you want to delete the site.
-- [ ] `site rm` might have `--force` option if the user wants to prevent being asked.
-- [ ] `build` shortcut for `site build`
-- [ ] `rm` shortcut for `site rm`
-- [ ] `list` add option `--draft` (will list for sites not built)
-#### Bugs
-- [ ] option `--full` in command `build` is not working
+### v0.2.1
+- [x] `build` shortcut for `site build`
+- [x] `rm` shortcut for `site rm`
+- [x] `list` add option `--draft` (will list for sites not built)
+#### Issues
+- [x] Option `--all` in command `build` is not working.
+- [x] Reduce size of asset image of subsite template.
+- [x] Building a blank site was causing an error.
 
-### v.0.2.2
+### v0.2.2
 - [ ] `serve` command might have the `--watch` option
+- [ ] `site remove` and `remove` command has to ask if you want to delete the site.
+- [ ] `site remove` and `remove` might have `--force` option if the user wants to prevent being asked.
+
+### v0.2.3
+- [ ] Jekyll plugin management.
