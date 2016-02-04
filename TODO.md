@@ -41,10 +41,11 @@
 - [x] Option `--all` in command `build` is not working.
 - [x] Building a blank site was causing an error.
 
-### v0.2.2
+### v0.3.0
+- [x] Update Jekyll dependency to 3.1.1
+
+### v0.3.1
 - [ ] `serve` command might have the `--watch` option
 - [ ] `site remove` and `remove` command has to ask if you want to delete the site.
 - [ ] `site remove` and `remove` might have `--force` option if the user wants to prevent being asked.
 
-### v0.2.3
-- [ ] Jekyll plugin management.
