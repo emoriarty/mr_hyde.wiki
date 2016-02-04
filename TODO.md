@@ -43,6 +43,10 @@
 
 ### v0.3.0
 - [x] Update Jekyll dependency to 3.1.1
+- [x] Leave all resources in root folder (removed 'sources' folder)
+#### Issues
+- [ ] Coffee files are not being compiled.
+- [ ] Update doc/sample files in order to match the new behavior.
 
 ### v0.3.1
 - [ ] `serve` command might have the `--watch` option
