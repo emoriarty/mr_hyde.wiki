@@ -1,13 +1,13 @@
 # MrHyde TODO list #
 
 ## Commons ##
-- [ ] Create blank site method for mrhyde
-- [ ] Improve and document mrhyde config options.
-- [ ] Do not forget about wiki
-- [ ] Do not forget remove puts and backtraces
-- [ ] Adapt testing
+- [x] Create blank site method for mrhyde
+- Improve and document mrhyde config options.
+- Do not forget up to date the wiki
+- Do not forget remove puts and backtraces
+- TESTING
 
-## Branch "server" 
+## Versions
 ### v0.2.0
 - [x] Modify the site template: One with a complete jekyll, example, another with just Mr. Hyde assets.
 - [x] Create 2 blank templates for subsite, one with own styles another with main styles
