@@ -44,12 +44,11 @@
 ### v0.3.0
 - [x] Update Jekyll dependency to 3.1.1
 - [x] Leave all resources in root folder (removed 'sources' folder)
+- [x] Removing coffee files and coffee default converter.
+- [x] Update doc/sample files in order to match the new behavior.
+- [ ] Change the `--full` option for `--isolate` when creating a nested site is more explanatory for what it does.
 #### Issues
-- [ ] Coffee files are not being compiled.
-- [ ] Update doc/sample files in order to match the new behavior.
-
-### v0.3.1
-- [ ] `serve` command might have the `--watch` option
-- [ ] `site remove` and `remove` command has to ask if you want to delete the site.
-- [ ] `site remove` and `remove` might have `--force` option if the user wants to prevent being asked.
+- [x] Check why when sample-full-site is created the confirmation output is shown twice.
+- [ ] Remove command option `--all` is not working.
+- [ ] Build command shows several times the Configuration file output when it builts nested sites.
 
