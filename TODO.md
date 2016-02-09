@@ -51,4 +51,6 @@
 - [x] Check why when sample-full-site is created the confirmation output is shown twice.
 - [ ] Remove command option `--all` is not working.
 - [ ] Build command shows several times the Configuration file output when it builts nested sites.
+- [ ] Compile mai site after all sites had been compiled.
+- [x] Nested mrhyde posts are not being compiled.
 
