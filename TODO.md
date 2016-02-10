@@ -46,11 +46,11 @@
 - [x] Leave all resources in root folder (removed 'sources' folder)
 - [x] Removing coffee files and coffee default converter.
 - [x] Update doc/sample files in order to match the new behavior.
-- [ ] Change the `--full` option for `--isolate` when creating a nested site is more explanatory for what it does.
 #### Issues
 - [x] Check why when sample-full-site is created the confirmation output is shown twice.
-- [ ] Remove command option `--all` is not working.
-- [ ] Build command shows several times the Configuration file output when it builts nested sites.
-- [ ] Compile mai site after all sites had been compiled.
+- [x] `remove` command option `--all` is not working.
+- [x] When a built site is removed main site might be built updated (rebuild).
+- [x] Build command shows several times the Configuration file output when it builts nested sites.
+- [x] Compile main site after all sites had been built is removing the nested built sites in destination folder.
 - [x] Nested mrhyde posts are not being compiled.
 
