@@ -54,3 +54,12 @@
 - [x] Compile main site after all sites had been built is removing the nested built sites in destination folder.
 - [x] Nested mrhyde posts are not being compiled.
 
+### v0.3.1
+- [x] MrHyde can be installed in the current directory 
+
+### v0.3.2
+- [x] `keep_files` method added into `Site` class letting concatenate new files.
+
+### v0.4.0
+- [x] Removed `_mrhyde.yml`, all settings are in `_config.yml`.
+
