@@ -57,9 +57,12 @@
 ### v0.3.1
 - [x] MrHyde can be installed in the current directory 
 
-### v0.3.2
-- [x] `keep_files` method added into `Site` class letting concatenate new files.
-
 ### v0.4.0
 - [x] Removed `_mrhyde.yml`, all settings are in `_config.yml`.
+- [x] `keep_files` method added into `Site` class letting concatenate new files.
+- [x] `--config` command option.
+- [x] `--quiet` command option.
+- [x] `--verbose` command option.
 
+#### Issues
+- [x] `--config` is not working fine combined `--all` options.
